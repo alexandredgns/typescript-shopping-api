@@ -1,0 +1,16 @@
+{
+  "dev": {
+    "driver": "pg",
+    "host": "127.0.0.1",
+    "database": "storefront",
+    "user": "postgres",
+    "password": "Dev26776"
+  },
+  "test": {
+    "driver": "pg",
+    "host": "127.0.0.1",
+    "database": "node_test",
+    "user": "postgres",
+    "password": "Dev26776"
+  }
+}

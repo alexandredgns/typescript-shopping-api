@@ -1,0 +1,42 @@
+{
+  "name": "code",
+  "version": "1.0.0",
+  "description": "Node API with PostgreSQL",
+  "main": "index.js",
+  "scripts": {
+    "start": "npm run build && node dist/server.js",
+    "build": "npx tsc",
+    "watch": "tsc-watch",
+    "test": "cross-env ENV=test db-migrate reset --env test up && npx tsc && jasmine dist/models/tests/**/*.js && db-migrate db:drop test"
+  },
+  "keywords": [],
+  "author": "Alexandre Diógenes",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/bcrypt": "^6.0.0",
+    "@types/cors": "^2.8.19",
+    "@types/jasmine": "^7.0.0",
+    "@types/node": "^26.6.5",
+    "@types/pg": "^8.23.1",
+    "cross-env": "^10.1.0",
+    "jasmine": "^7.0.0",
+    "jasmine-spec-reporter": "^7.0.0",
+    "nodemon": "^3.1.14",
+    "ts-node": "^10.9.2",
+    "tsc-watch": "^7.2.1",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "@types/express": "^5.0.6",
+    "@types/jsonwebtoken": "^9.0.10",
+    "bcrypt": "^6.0.0",
+    "cors": "^2.8.6",
+    "db-migrate": "^1.9.0",
+    "db-migrate-pg": "^1.7.1",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "jasmine-ts": "^0.4.0",
+    "jsonwebtoken": "^9.0.3",
+    "pg": "^8.23.1"
+  }
+}
