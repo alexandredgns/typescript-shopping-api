@@ -1,5 +1,8 @@
 import express, { Request, Response } from 'express';
 import cors from 'cors';
+import userRoutes from './handlers/users';
+import productRoutes from './handlers/products';
+import orderRoutes from './handlers/orders';
 
 
 const app: express.Application = express();
@@ -13,6 +16,10 @@ app.get('/', (_req: Request, res: Response) => {
 });
 
 // MIDDLEWARES
+userRoutes(app);
+productRoutes(app);
+orderRoutes(app);
+
 
 app.listen(port, () => {
     console.log(`Server is running on port ${port}`);
